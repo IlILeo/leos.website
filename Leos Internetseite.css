@@ -51,10 +51,24 @@ main {
 }
 
 .drawing-button {
-  position: absolute;
+  color: rgb(0, 0, 0);
 }
 
+.anime-button {
+  color: rgb(0, 0, 0);
+}
 
+.music-button {
+  color: rgb(0, 0, 0);
+}
+
+.coding-button {
+  color: rgb(0, 0, 0);
+}
+
+.board-button {
+  color: rgb(0, 0, 0);
+}
 
 .impress {
   padding: 10px 25%;
