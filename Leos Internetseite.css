@@ -50,6 +50,12 @@ main {
   display: none;
 }
 
+.drawing-button {
+  position: absolute;
+}
+
+
+
 .impress {
   padding: 10px 25%;
   display: flex;
