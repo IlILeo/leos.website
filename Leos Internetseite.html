@@ -8,17 +8,22 @@
   </head>
   <body>
     <main>
-      <div>
-        <button class="button-welcome" id="W-Btn" onclick="welcomein()">Welcome</button>
-        <button class="button-reload" id="reload-btn" onclick="ReloadPage()" hidden>Go Back</button>
-      </div>
+      <div class="room">        
+        <div class="image-area">
+          <button class="hotspot drawing-button" id="drawing-btn"
+            onclick="Drawing()" aria-label="Drawing" hidden></button>
+          <button class="hotspot music-button" id="music-btn"
+            onclick="Music()" aria-label="Music" hidden></button>
+          <button class="hotspot coding-button" id="coding-btn"
+            onclick="Coding()" aria-label="Coding" hidden></button>
+          <button class="hotspot board-button" id="board-btn"
+            onclick="Board()" aria-label="Board" hidden></button>
+        </div>
 
-      <div>
-        <button class="drawing-button" id="drawing-btn" onclick="Drawing()" hidden></button>
-        <button class="anime-button" id="anime-btn" onclick="Anime()" hidden></button>
-        <button class="music-button" id="music-btn" onclick="Music()" hidden></button>
-        <button class="coding-button" id="coding-btn" onclick="Coding()" hidden></button>
-        <button class="board-button" id="board-btn" onclick="Board()" hidden></button>
+        <button class="button-welcome" id="W-Btn"
+          onclick="welcomein()">Welcome</button>
+        <button class="button-reload" id="reload-btn"
+          onclick="ReloadPage()" hidden>Go Back</button>
       </div>
     </main>
 

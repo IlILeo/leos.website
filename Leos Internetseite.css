@@ -14,6 +14,32 @@ body {
 
 main {
   flex: 1;
+  display: grid;
+  place-items: center;
+}
+
+.room {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+
+.image-area {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max(100vw, 177.78vh);
+  height: max(100vh, 56.25vw);
+  transform: translate(-50%, -50%);
+}
+
+.hotspot {
+  position: absolute;
+}
+
+.hotspot:hover,
+.hotspot:focus-visible {
+  background: rgb(23 206 136 / 30%);
 }
 
 .button-welcome {
@@ -22,7 +48,6 @@ main {
   left: 50%;
   transform: translate(-50%, -50%);
   display: flex;
-  gap: 12px;
   padding: 10px 20px;
   font-size: 16px;
   cursor: pointer;
@@ -50,25 +75,10 @@ main {
   display: none;
 }
 
-.drawing-button {
-  color: rgb(0, 0, 0);
-}
-
-.anime-button {
-  color: rgb(0, 0, 0);
-}
-
-.music-button {
-  color: rgb(0, 0, 0);
-}
-
-.coding-button {
-  color: rgb(0, 0, 0);
-}
-
-.board-button {
-  color: rgb(0, 0, 0);
-}
+.drawing-button { left: 22%; top: 7%;  width: 9%;  height: 24%; }
+.music-button   { left: 40%; top: 5%;  width: 10%; height: 24%; }
+.coding-button  { left: 25%; top: 34%; width: 39%; height: 24%; }
+.board-button   { left: 78%; top: 52%; width: 21%; height: 46%; }
 
 .impress {
   padding: 10px 25%;
